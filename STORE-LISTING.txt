@@ -1,0 +1,60 @@
+NAME
+Review Plus for Overleaf — BETA
+
+SHORT DESCRIPTION
+THIS EXTENSION IS FOR BETA TESTING. Search loaded Overleaf discussions and use confirmed native review actions.
+
+CATEGORY
+Productivity (choose the closest current category in the dashboard)
+
+LANGUAGE
+English
+
+DETAILED DESCRIPTION
+THIS EXTENSION IS FOR BETA TESTING.
+
+Find the discussion you need without leaving Overleaf.
+
+Review Plus adds a compact panel to Overleaf project pages so researchers can search loaded comments and replies, filter by participant or status, and return to the original discussion.
+
+FEATURES
+• Search loaded comments and replies.
+• Filter discussions by participant and resolution status.
+• See counts for loaded, unresolved, and resolved discussions.
+• Navigate to an original discussion with a brief green outline.
+• Reply using Overleaf’s own reply editor.
+• Resolve and reopen through native Overleaf controls, with confirmation for every action.
+• Minimize the panel when you need more space.
+
+LOCAL PROCESSING
+Review content stays in your browser. The extension has no analytics, advertising, AI processing, external content transmission, or saved comment database. Overleaf continues its normal network activity when you use its native features.
+
+BETA LIMITATIONS
+Searches and counts cover discussions currently loaded in the interface, not a complete project-wide inventory. Open Overleaf’s Resolved comments popover to include closed discussions. English-language controls on overleaf.com are supported; other languages, self-hosted deployments, and virtualized long-project views are not validated. Interface changes may affect detection. Unknown status does not mean resolved.
+
+START HERE
+Install, refresh an Overleaf project page, open Review, and test with dummy comments first. Click Reply to use Overleaf’s original editor. Resolve/Reopen affect the shared project only after confirmation.
+
+Independent extension. Not affiliated with or endorsed by Overleaf.
+Support: radhikrammohan@gmail.com
+
+SINGLE PURPOSE
+Help researchers find and manage rendered Overleaf review discussions through local search, filters, navigation, and explicit native review actions.
+
+PERMISSION JUSTIFICATION
+Static content script access is limited to https://www.overleaf.com/project/* and https://overleaf.com/project/*. It is needed to read rendered review discussions and their native controls and show the local review panel. No tabs, history, cookies, storage, scripting, background worker, or broad all-sites permissions are requested.
+
+REMOTE CODE
+No. All executable code and assets are bundled in the extension ZIP.
+
+PRIVACY PRACTICES NOTES
+The extension locally handles website content and participant display names; it does not transmit them off device. Do not describe it as never accessing user data. Disclose local handling in the listing and privacy policy. Match the dashboard’s current definitions when completing its categories; the reviewer explanation below explicitly describes local processing.
+
+DATA USE CERTIFICATIONS
+No sale or transfer to third parties. No unrelated use. No creditworthiness or lending use.
+
+SUPPORT EMAIL
+radhikrammohan@gmail.com
+
+DISTRIBUTION
+Unlisted. Anyone with the Chrome Web Store link can install; this is not access-controlled private testing. All visibility settings undergo review.

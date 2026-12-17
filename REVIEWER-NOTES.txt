@@ -1,0 +1,22 @@
+Review Plus for Overleaf — BETA 0.3.0
+
+This independent extension enhances rendered Overleaf review discussions. No publisher-specific login is required. A normal Overleaf account is needed to use Overleaf; use a disposable blank project with dummy comments. No reviewer credentials or access to private manuscripts are supplied or required.
+
+1. Sign in to overleaf.com using your own test account and open a disposable project.
+2. Add two native dummy comment threads and a reply inside one thread.
+3. Open Review. The Review Plus panel should appear. The header shows v0.3.0 BETA.
+4. Search a word in the original comment and a word in the reply. Confirm each matches the proper thread. Comments and replies count as one discussion.
+5. Select a participant and Unresolved. Unknown status is kept separate.
+6. Click a result or navigation arrow. The native discussion is selected and outlined briefly.
+7. Click Reply. Focus moves to the native reply editor. The extension does not submit a reply or read credentials.
+8. Click Resolve on one dummy thread. Cancel first; nothing should change. Repeat and confirm; only that thread should resolve through Overleaf’s native button.
+9. Open Overleaf’s native Resolved comments popover. The loaded resolved discussion appears in the extension. Click Reopen, confirm, and verify Overleaf restores the discussion.
+10. Minimize/Open the panel and refresh the project.
+
+All extension processing happens in browser memory. No extension network calls, analytics, persistent storage, remote code, server, unofficial API, or third-party libraries. User-initiated native actions use Overleaf’s own controls and normal service behavior. Content script matches only Overleaf project pages. No additional permission list is requested.
+
+Status/control selectors were inspected against the live Overleaf interface in a disposable project. Missing, changed, ambiguous, disabled, or stale native controls prevent writes. Resolve/Reopen recheck the same discussion before and after confirmation. Writes require trusted click events, and no automatic retry or bulk write exists.
+
+Counts cover rendered discussions only. The resolved popover must be open to load closed discussions. English native control labels are supported. This beta has been tested on Chrome/macOS with one author, three dummy threads, and multiple replies; multi-author and large-project testing is intentionally the next phase. Do not infer broader validation.
+
+Support: radhikrammohan@gmail.com
