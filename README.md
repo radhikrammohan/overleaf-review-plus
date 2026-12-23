@@ -1,39 +1,38 @@
-# Review Plus for Overleaf — BETA
+# Review Plus for Overleaf — Beta
 
-Open-source development repository for the independent local Chrome extension. Not affiliated with or endorsed by Overleaf.
+An independent, open-source Chrome extension for searching and navigating loaded Overleaf discussions. Not affiliated with or endorsed by Overleaf.
 
-Version 0.3.0. Search loaded comments and replies, filter by participant/status, navigate native discussions, focus the native Reply editor, and confirm each native Resolve/Reopen action. Processing stays in browser memory. No external content transmission, analytics, remote code, persistent storage, backend, or unofficial write API.
+## Current version: 0.3.2
 
-## Install locally
+- Click the Chrome toolbar icon to open or close Review Plus. The panel starts closed after each refresh, and stops monitoring comments while closed.
+- Search comments and replies, filter by participant or status, and navigate to native discussions.
+- Focus the native reply editor. Resolve and Reopen require explicit confirmation for each discussion.
+- Latin Modern Roman serif typography, sentence-case labels, black text, and a bright light blue palette. Fonts are bundled locally.
 
-Download/clone this repository, open chrome://extensions, enable Developer mode, click Load unpacked, and select the repository folder containing manifest.json. Refresh Overleaf and open Review. Disable any previous copy first.
+## Install for testing
 
-Store testers will install from the unlisted Chrome Web Store link after Google approves the release; Developer mode is unnecessary for store installs.
+1. Download and extract `review-plus-overleaf-beta-0.3.2.zip` from this repository.
+2. Open `chrome://extensions` in Chrome and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the extracted folder containing `manifest.json`.
+4. Open or refresh an Overleaf project and open its native Review panel.
+5. Click the Review Plus toolbar icon. If necessary, pin it using Chrome’s Extensions menu.
 
-## Validate and package
+To update an existing unpacked installation, replace its files, click **Reload** on its Chrome extensions card, and refresh Overleaf.
 
-Run `node validate-release.cjs`. No package installation is needed. The checks cover syntax, manifest scope, runtime assets, network/storage absence, and 26 action guard cases.
+## Privacy and limitations
 
-`review-plus-overleaf-beta-0.3.0.zip` is the current Chrome Web Store upload. `release-kit-0.3.0.zip` preserves the full preparation kit. For a new release, increase manifest and visible versions, test, then ZIP manifest.json, content.js, privacy-policy.html, and icons/ with manifest.json at the ZIP root.
+Discussion processing stays in browser memory. No analytics, external transmission, persistent storage, remote code, or unofficial write API. A local background worker routes toolbar clicks only. Overleaf continues its normal network activity for native actions.
 
-## Documentation
+Counts cover rendered discussions only. Open native Resolved comments to include resolved threads. English Overleaf controls are supported; interface changes may affect detection. Unknown status is never treated as resolved. Test with disposable content first.
 
-- TESTER-GUIDE.md — beta tasks and feedback instructions.
-- STORE-LISTING.txt — listing copy and privacy field guidance.
-- REVIEWER-NOTES.txt — disposable-project review steps.
-- START-HERE.md — submission instructions (written before the GitHub privacy page was published; use https://radhikrammohan.github.io/review-plus-privacy/ after publication).
-- PRIVACY-POLICY.txt / privacy-policy.html — policy for local data handling.
+[Privacy and support](https://radhikrammohan.github.io/review-plus-privacy/) · Support: radhikrammohan@gmail.com
 
-## Boundaries
+## Validation
 
-Counts cover rendered discussions only. Open native Resolved comments to load closed threads. English Overleaf controls are supported. Native interface changes may break detection. Unknown is never treated as resolved. Confirmation is required for each shared-project resolution change; no bulk actions or retries.
+Run `node validate-release.cjs` and `node test-panel-toggle.cjs`. The checks cover packaging assumptions, syntax, 26 native-action guard cases, and panel lifecycle/routing. Open/close and the serif design were also checked in Chrome on a disposable project. The latest blue/black color changes pass automated checks; live visual verification is pending because Chrome displayed a blank settings page. The included store screenshot shows the older 0.3.0 design.
 
-The repository contains source, tests, dummy-project store artwork, and release documents only. No manuscript, credentials, or private project export is included. Licensed under the MIT License. See LICENSE. Contributions are welcome; do not include manuscripts, project links, or credentials in issues.
+The current upload archive is `review-plus-overleaf-beta-0.3.2.zip`; `release-kit-0.3.2.zip` contains the preparation kit. Older archives are retained for reference. This is a researcher beta, not a claim of universal compatibility or store approval.
 
-Support: radhikrammohan@gmail.com
+## License
 
-
-## Links
-
-- Source: https://github.com/radhikrammohan/overleaf-review-plus
-- Privacy and support: https://radhikrammohan.github.io/review-plus-privacy/
+Extension code: MIT, see `LICENSE`. Bundled Latin Modern fonts: GUST Font License, see `FONT-LICENSE.txt`.

@@ -13,7 +13,7 @@ After the store release is approved, install from the unlisted store link provid
 5. Click Reply and confirm the correct native editor receives focus. Type and submit a dummy reply using Overleaf; the discussion count should stay the same.
 6. Cancel Resolve once; the thread should stay open. Then confirm Resolve and check the native result.
 7. Open Overleaf’s Resolved comments. Find the closed discussion, click Reopen, and confirm. Verify the discussion reappears.
-8. Try Current file, Overview, a second source file, long threads, refresh, Minimize/Open, and browser zoom.
+8. Try Current file, Overview, a second source file, long threads, refresh, toolbar open/close, and browser zoom.
 
 Counts cover loaded discussions only. Closing the native resolved popover removes its closed threads from the panel. An Unknown status indicates unsupported or changed controls, not a resolved discussion.
 
@@ -29,3 +29,6 @@ Email **radhikrammohan@gmail.com** with:
 Do not email unpublished manuscript text, credentials, or private project links. No automatic feedback or telemetry is sent by the extension.
 
 To stop using the beta, remove or disable it at chrome://extensions and refresh Overleaf. Removal does not undo native replies or resolution changes.
+
+
+On-demand panel (0.3.2): starts closed. Click the Chrome toolbar icon to open or close it, or use Close inside the panel. Refresh starts closed again. A bundled local background worker only routes toolbar clicks; it receives no discussion content and makes no network requests. Open/close/reopen was verified in Chrome on the disposable test project. The included store screenshot was captured with 0.3.0.

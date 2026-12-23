@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Review Plus for Overleaf \u2014 BETA",
-  "version": "0.3.0",
+  "version": "0.3.2",
   "description": "THIS EXTENSION IS FOR BETA TESTING. Search loaded Overleaf discussions and use confirmed native review actions.",
   "content_scripts": [
     {
@@ -23,5 +23,17 @@
   },
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'"
+  },
+  "action": {
+    "default_title": "Open or close Review Plus",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
   }
 }
