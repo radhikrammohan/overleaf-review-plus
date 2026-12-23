@@ -1,6 +1,6 @@
 # Chrome Web Store beta release — start here
 
-**Release:** Review Plus for Overleaf — BETA, version 0.3.2  
+**Release:** Review Plus for Overleaf — BETA, version 0.3.3  
 **Distribution:** Unlisted — anyone with the store link can install  
 **Support:** radhikrammohan@gmail.com
 
@@ -20,9 +20,9 @@ Do not send account credentials to testers or to support.
 
 ## 3. Upload the correct ZIP
 
-Choose **New item** and upload **review-plus-overleaf-beta-0.3.2.zip** from this folder.
+Choose **New item** and upload **review-plus-overleaf-beta-0.3.3.zip** from this folder.
 
-That ZIP contains the extension only. Do not upload **release-kit-0.3.2.zip**, which is a backup of this entire preparation kit. Do not upload a CRX or pack a private signing key.
+That ZIP contains the extension only. Do not upload **release-kit-0.3.3.zip**, which is a backup of this entire preparation kit. Do not upload a CRX or pack a private signing key.
 
 ## 4. Complete the listing
 
@@ -65,7 +65,7 @@ Keep the same store item for future updates. Increase manifest version, update t
 
 ## Evidence and limits
 
-The source and action flow were tested on Chrome/macOS with English Overleaf controls. A real dummy-project screenshot verifies 0.3.2 renders, detects three unresolved discussions, and exposes the expected controls. Earlier live tests verified reply focus/submission, Resolve cancellation, resolution, reopening, and restoration of the three dummy threads. Release 0.3.2 additionally passes 26 automated action-guard cases, manifest checks, syntax checks, and package/privacy checks. It is ready for researcher beta review, not a claim of universal compatibility or guaranteed store approval.
+The source and action flow were tested on Chrome/macOS with English Overleaf controls. A real dummy-project screenshot verifies 0.3.3 renders, detects three unresolved discussions, and exposes the expected controls. Earlier live tests verified reply focus/submission, Resolve cancellation, resolution, reopening, and restoration of the three dummy threads. Release 0.3.3 additionally passes 26 automated action-guard cases, manifest checks, syntax checks, and package/privacy checks. It is ready for researcher beta review, not a claim of universal compatibility or guaranteed store approval.
 
 Search and counts cover loaded discussions only. Multi-author, cross-file, long/virtualized views, alternate languages, accessibility, and performance should be tested by the beta group. The extension can stop working when Overleaf changes its interface. No real manuscript content is included in this kit.
 
@@ -78,4 +78,4 @@ Search and counts cover loaded discussions only. Multi-author, cross-file, long/
 - [Privacy-policy requirement](https://developer.chrome.com/docs/webstore/program-policies/privacy)
 
 
-On-demand panel (0.3.2): starts closed. Click the Chrome toolbar icon to open or close it, or use Close inside the panel. Refresh starts closed again. A bundled local background worker only routes toolbar clicks; it receives no discussion content and makes no network requests. Open/close/reopen was verified in Chrome on the disposable test project. The included store screenshot was captured with 0.3.0.
+On-demand panel (0.3.3): starts closed. Click the Chrome toolbar icon to open or close it, or use Close inside the panel. Refresh starts closed again. A bundled local background worker only routes toolbar clicks; it receives no discussion content and makes no network requests. Open/close/reopen was verified in Chrome on the disposable test project. The included store screenshot was captured with 0.3.0.

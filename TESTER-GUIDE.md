@@ -31,4 +31,4 @@ Do not email unpublished manuscript text, credentials, or private project links.
 To stop using the beta, remove or disable it at chrome://extensions and refresh Overleaf. Removal does not undo native replies or resolution changes.
 
 
-On-demand panel (0.3.2): starts closed. Click the Chrome toolbar icon to open or close it, or use Close inside the panel. Refresh starts closed again. A bundled local background worker only routes toolbar clicks; it receives no discussion content and makes no network requests. Open/close/reopen was verified in Chrome on the disposable test project. The included store screenshot was captured with 0.3.0.
+On-demand panel (0.3.3): starts closed. Click the Chrome toolbar icon to open or close it, or use Close inside the panel. Refresh starts closed again. A bundled local background worker only routes toolbar clicks; it receives no discussion content and makes no network requests. Open/close/reopen was verified in Chrome on the disposable test project. The included store screenshot was captured with 0.3.0.

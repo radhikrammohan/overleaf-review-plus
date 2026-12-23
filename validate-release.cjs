@@ -2,7 +2,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const dir=__dirname;
 const source=fs.readFileSync(path.join(dir,'content.js'),'utf8'),manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8'));
-assert.equal(manifest.manifest_version,3);assert.equal(manifest.version,'0.3.2');assert.ok(manifest.name.endsWith('BETA'));assert.ok(manifest.description.length<=132);
+assert.equal(manifest.manifest_version,3);assert.equal(manifest.version,'0.3.3');assert.ok(manifest.name.endsWith('BETA'));assert.ok(manifest.description.length<=132);
 assert.deepEqual(manifest.content_scripts[0].matches,['https://www.overleaf.com/project/*','https://overleaf.com/project/*']);
 assert.ok(!manifest.permissions&&!manifest.host_permissions&&!manifest.externally_connectable&&!manifest.web_accessible_resources);
 assert.deepEqual(manifest.background,{service_worker:'background.js'});assert.equal(manifest.action.default_title,'Open or close Review Plus');

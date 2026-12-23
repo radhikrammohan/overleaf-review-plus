@@ -1,10 +1,10 @@
-Review Plus for Overleaf — BETA 0.3.2
+Review Plus for Overleaf — BETA 0.3.3
 
 This independent extension enhances rendered Overleaf review discussions. No publisher-specific login is required. A normal Overleaf account is needed to use Overleaf; use a disposable blank project with dummy comments. No reviewer credentials or access to private manuscripts are supplied or required.
 
 1. Sign in to overleaf.com using your own test account and open a disposable project.
 2. Add two native dummy comment threads and a reply inside one thread.
-3. Open Review, then click the Review Plus Chrome toolbar icon. The panel should appear. The header shows v0.3.2 BETA.
+3. Open Review, then click the Review Plus Chrome toolbar icon. The panel should appear. The header shows v0.3.3 BETA.
 4. Search a word in the original comment and a word in the reply. Confirm each matches the proper thread. Comments and replies count as one discussion.
 5. Select a participant and Unresolved. Unknown status is kept separate.
 6. Click a result or navigation arrow. The native discussion is selected and outlined briefly.
@@ -22,4 +22,4 @@ Counts cover rendered discussions only. The resolved popover must be open to loa
 Support: radhikrammohan@gmail.com
 
 
-On-demand panel (0.3.2): starts closed. Click the Chrome toolbar icon to open or close it, or use Close inside the panel. Refresh starts closed again. A bundled local background worker only routes toolbar clicks; it receives no discussion content and makes no network requests. Open/close/reopen was verified in Chrome on the disposable test project. The included store screenshot was captured with 0.3.0.
+On-demand panel (0.3.3): starts closed. Click the Chrome toolbar icon to open or close it, or use Close inside the panel. Refresh starts closed again. A bundled local background worker only routes toolbar clicks; it receives no discussion content and makes no network requests. Open/close/reopen was verified in Chrome on the disposable test project. The included store screenshot was captured with 0.3.0.
